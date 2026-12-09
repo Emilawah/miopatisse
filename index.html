@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mes pâtisseries</title>
+  <meta name="description" content="Toutes mes recettes de pâtisserie en vidéo, mises à jour automatiquement depuis Instagram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="./" id="brand">Ma Pâtisserie</a>
+      <a class="btn btn--ghost" id="ig-link" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+        <span id="ig-handle">Instagram</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">Recettes en vidéo</p>
+      <h1 id="slogan">Des douceurs faites maison</h1>
+      <p class="hero__sub"><span id="count">0</span> recettes · mises à jour automatiquement à chaque nouvelle vidéo</p>
+    </section>
+
+    <section class="wrap">
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm9 16-4-4"/></svg>
+          <input id="q" type="search" placeholder="Chercher une recette, un ingrédient…" autocomplete="off">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="Filtrer par catégorie"></div>
+      </div>
+
+      <div class="grid" id="grid" aria-live="polite"></div>
+      <p class="empty" id="empty" hidden>Aucune recette ne correspond à votre recherche.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>© <span id="year"></span> <span id="foot-name">Ma Pâtisserie</span> · Retrouvez toutes les vidéos sur <a id="foot-ig" href="#" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="foot__updated" id="updated"></p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="m-title">
+    <button class="modal__close" id="m-close" aria-label="Fermer">×</button>
+    <div class="modal__body">
+      <div class="modal__media" id="m-media"></div>
+      <article class="modal__text">
+        <p class="eyebrow" id="m-date"></p>
+        <h2 id="m-title"></h2>
+        <div class="meta" id="m-meta"></div>
+        <div id="m-desc" class="desc"></div>
+        <section id="m-ing-wrap"><h3>Ingrédients</h3><ul id="m-ing"></ul></section>
+        <section id="m-steps-wrap"><h3>Préparation</h3><ol id="m-steps"></ol></section>
+        <a class="btn" id="m-link" href="#" target="_blank" rel="noopener">▶ Voir la vidéo sur Instagram</a>
+      </article>
+    </div>
+  </dialog>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

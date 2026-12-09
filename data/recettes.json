@@ -1,0 +1,103 @@
+{
+  "misAJour": "2026-12-09T08:00:36+00:00",
+  "recettes": [
+    {
+      "id": "demo1",
+      "titre": "Tarte au citron meringuée",
+      "date": "2026-12-05T17:30:00+0000",
+      "duree": "45 min",
+      "description": [
+        "La plus gourmande, avec une meringue italienne bien dorée"
+      ],
+      "ingredients": [
+        "1 pâte sablée",
+        "3 citrons jaunes",
+        "150 g de sucre",
+        "3 œufs",
+        "80 g de beurre"
+      ],
+      "etapes": [
+        "Cuire la pâte à blanc 15 min à 180°C.",
+        "Préparer le lemon curd au bain-marie.",
+        "Garnir, puis pocher la meringue et la dorer au chalumeau."
+      ],
+      "tags": [
+        "citron",
+        "patisserie",
+        "recette",
+        "tarte"
+      ],
+      "image": null,
+      "lien": "https://www.instagram.com/"
+    },
+    {
+      "id": "demo2",
+      "titre": "Cookies moelleux aux pépites de chocolat",
+      "date": "2026-11-28T12:00:00+0000",
+      "duree": "20 min",
+      "description": [
+        "Prêts en 20 minutes !"
+      ],
+      "ingredients": [
+        "120 g de beurre mou",
+        "100 g de sucre roux",
+        "1 œuf",
+        "200 g de farine",
+        "150 g de chocolat"
+      ],
+      "etapes": [
+        "Mélanger beurre et sucre",
+        "Ajouter l'œuf, la farine puis le chocolat",
+        "Cuire 10 min à 180°C"
+      ],
+      "tags": [
+        "chocolat",
+        "cookies",
+        "RecetteRapide"
+      ],
+      "image": null,
+      "lien": "https://www.instagram.com/"
+    },
+    {
+      "id": "demo3",
+      "titre": "Paris-Brest revisité praliné noisette maison",
+      "date": "2026-11-15T09:00:00+0000",
+      "duree": "",
+      "description": [
+        "Une pâte à choux croustillante et une crème mousseline ultra fondante."
+      ],
+      "ingredients": [],
+      "etapes": [],
+      "tags": [
+        "choux",
+        "patisserie",
+        "praliné",
+        "recettefacile"
+      ],
+      "image": null,
+      "lien": "https://www.instagram.com/"
+    },
+    {
+      "id": "demo4",
+      "titre": "Fondant au chocolat cœur coulant",
+      "date": "2026-11-02T09:00:00+0000",
+      "duree": "25 min",
+      "description": [],
+      "ingredients": [
+        "200 g de chocolat noir",
+        "100 g de beurre",
+        "3 œufs",
+        "80 g de sucre",
+        "40 g de farine"
+      ],
+      "etapes": [],
+      "tags": [
+        "chocolat",
+        "recette"
+      ],
+      "image": null,
+      "lien": "https://www.instagram.com/"
+    }
+  ],
+  "demo": true
+}
